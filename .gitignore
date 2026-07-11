@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environment
+.venv/
+venv/
+
+# Dataset
+data/
+
+# Model Weights
+weights/
+
+# Outputs
+outputs/
+
+# YOLO
+runs/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
