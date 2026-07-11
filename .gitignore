@@ -1,29 +1,26 @@
 # Python
 __pycache__/
-*.pyc
-
-# Jupyter
-.ipynb_checkpoints/
+*.py[cod]
+*.egg-info/
 
 # Virtual Environment
 .venv/
 venv/
 
+# Jupyter
+.ipynb_checkpoints/
+
 # Dataset
 data/
 
-# Model Weights
-weights/
-
-# Outputs
-outputs/
-
-# YOLO
+# Training outputs
+artifacts/
 runs/
 
-# VS Code
+# IDE
 .vscode/
+.idea/
 
-# OS
+# Operating System
 .DS_Store
 Thumbs.db
